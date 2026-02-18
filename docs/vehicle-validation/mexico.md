@@ -90,3 +90,4 @@ try {
 - **Fleet Management**: Track company vehicle information
 - **Law Enforcement**: Verify vehicle registration and ownership
 - **Due Diligence**: Verify vehicle information for transactions
+- **Costumer APP**: Verify vehicle information for safety/insurance purposes
