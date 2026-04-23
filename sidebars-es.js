@@ -67,10 +67,11 @@ const sidebars = {
 				},
 				{
 					type: "category",
-					label: "Pruebas Faciales de Conocimiento Cero",
+					label: "HumanAuthn",
 					collapsible: true,
 					items: [
 						"biometrics/pruebas-faciales-conocimiento-cero-resumen",
+						"biometrics/humanauthn-vs-ur-codes",
 						"biometrics/pruebas-faciales-conocimiento-cero-encriptar",
 						"biometrics/pruebas-faciales-conocimiento-cero-encriptar-codigo-qr",
 						"biometrics/pruebas-faciales-conocimiento-cero-desencriptar",
@@ -281,10 +282,22 @@ const sidebars = {
 					key: "vehiculos-brazil",
 				},
 				{
-					type: "doc",
-					id: "validacion-vehiculos/chile",
+					type: "category",
 					label: "🇨🇱 Chile",
-					key: "vehiculos-chile",
+					collapsible: true,
+					items: [
+						{
+							type: "doc",
+							id: "validacion-vehiculos/chile",
+							label: "Resumen",
+							key: "vehiculos-chile-resumen",
+						},
+						{
+							type: "doc",
+							id: "validacion-vehiculos/chile/informacion-vehiculo-v3",
+							label: "Información de Vehículo (v3)",
+						},
+					],
 				},
 				{
 					type: "category",
@@ -591,32 +604,6 @@ const sidebars = {
 				},
 				{
 					type: "category",
-					label: "Flujos de Proyecto",
-					key: "resources-flujos-de-proyecto",
-					collapsible: true,
-					items: [
-						"resources/flujos-de-proyecto/el-objeto-flujo-de-proyecto",
-						"resources/flujos-de-proyecto/actualizar-un-flujo-de-proyecto",
-						"resources/flujos-de-proyecto/eliminar-un-flujo-de-proyecto",
-					],
-				},
-				{
-					type: "category",
-					label: "Inicios de Sesión de Aplicación",
-					collapsible: true,
-					items: [
-						"resources/inicios-sesion-aplicacion/inicios-sesion-aplicacion",
-						"resources/inicios-sesion-aplicacion/el-objeto-inicio-sesion-aplicacion",
-						"resources/inicios-sesion-aplicacion/crear-un-inicio-sesion-aplicacion",
-						"resources/inicios-sesion-aplicacion/recuperar-un-inicio-sesion-aplicacion",
-						"resources/inicios-sesion-aplicacion/listar-todos-los-inicios-sesion-aplicacion",
-						"resources/inicios-sesion-aplicacion/crear-una-validacion-biometrica-inicio-sesion-aplicacion",
-						"resources/inicios-sesion-aplicacion/validar-una-validacion-biometrica-inicio-sesion-aplicacion",
-						"resources/inicios-sesion-aplicacion/ejemplo-acceso-por-email",
-					],
-				},
-				{
-					type: "category",
 					label: "Registros de Aplicación",
 					collapsible: true,
 					items: [
@@ -644,28 +631,6 @@ const sidebars = {
 						"resources/validaciones-biometricas/crear-una-validacion-biometrica",
 						"resources/validaciones-biometricas/recuperar-una-validacion-biometrica",
 						"resources/validaciones-biometricas/listar-todas-las-validaciones-biometricas",
-					],
-				},
-				{
-					type: "category",
-					label: "Colecciones",
-					collapsible: true,
-					items: [
-						"resources/colecciones/el-objeto-coleccion",
-						"resources/colecciones/crear-una-coleccion",
-						"resources/colecciones/listar-todas-las-colecciones",
-						"resources/colecciones/recuperar-una-coleccion",
-					],
-				},
-				{
-					type: "category",
-					label: "Créditos",
-					collapsible: true,
-					items: [
-						"resources/creditos/creditos",
-						"resources/creditos/el-objeto-credito",
-						"resources/creditos/listar-todos-los-registros-credito",
-						"resources/creditos/recuperar-un-registro-credito",
 					],
 				},
 				{
@@ -752,6 +717,8 @@ const sidebars = {
 					items: [
 						"resources/webhooks/webhooks",
 						"resources/webhooks/integracion-webhook",
+						"resources/webhooks/smart-enroll-kyc-webhooks",
+						"resources/webhooks/eventos-soportados",
 						"resources/webhooks/el-objeto-webhook",
 						"resources/webhooks/crear-un-webhook",
 						"resources/webhooks/recuperar-un-webhook",
@@ -783,4 +750,4 @@ const sidebars = {
 	],
 };
 
-export default sidebars;
+module.exports = sidebars;

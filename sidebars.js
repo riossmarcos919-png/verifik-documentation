@@ -89,10 +89,11 @@ const sidebars = {
 				},
 				{
 					type: "category",
-					label: "Zero Knowledge Face Proofs",
+					label: "HumanAuthn",
 					collapsible: true,
 					items: [
 						"biometrics/zero-knowledge-face-proofs-overview",
+						"biometrics/humanauthn-vs-ur-codes",
 						"biometrics/zero-knowledge-face-proofs-encrypt",
 						"biometrics/zero-knowledge-face-proofs-encrypt-qr-code",
 						"biometrics/zero-knowledge-face-proofs-decrypt",
@@ -396,10 +397,22 @@ const sidebars = {
 					key: "vehicle-brazil",
 				},
 				{
-					type: "doc",
-					id: "vehicle-validation/chile",
+					type: "category",
 					label: "🇨🇱 Chile",
-					key: "vehicle-chile",
+					collapsible: true,
+					items: [
+						{
+							type: "doc",
+							id: "vehicle-validation/chile",
+							label: "Overview",
+							key: "vehicle-chile-overview",
+						},
+						{
+							type: "doc",
+							id: "vehicle-validation/chile/vehicle-information-v3",
+							label: "Vehicle Information (v3)",
+						},
+					],
 				},
 				{
 					type: "category",
@@ -895,6 +908,8 @@ const sidebars = {
 					items: [
 						"resources/webhooks/webhooks",
 						"resources/webhooks/webhook-integration",
+						"resources/webhooks/smart-enroll-kyc-webhooks",
+						"resources/webhooks/supported-events",
 						"resources/webhooks/the-webhook-object",
 						"resources/webhooks/create-a-webhook",
 						"resources/webhooks/retrieve-a-webhook",
